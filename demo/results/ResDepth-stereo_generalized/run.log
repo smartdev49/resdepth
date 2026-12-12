@@ -1,0 +1,73 @@
+Perform data allocation...
+
+Data initialization
+-------------------
+
+Read image pairs...
+
+Dataset 0: demo_dataset
+~~~~~~~~~~~~~~~~~~~~~~~
+
+The following image pairs will be used for inference:
+15MAR17102414-P1BS-502980289080_01_P002.tif, 17OCT07103158-P1BS-501653123070_01_P002.tif
+17OCT07103158-P1BS-501653123070_01_P002.tif, 18APR10105411-P1BS-502091706050_01_P002.tif
+
+
+Read normalization parameters...
+
+
+Define model
+------------
+
+Initialize model...
+Load model weights: ./demo/models/ResDepth-stereo_generalized/checkpoints/Model_best.pth
+
+
+Inference
+---------
+
+Dataset 0: demo_dataset
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+Inference using the following stereo pair:   (0, 1)
+Image 0:	15MAR17102414-P1BS-502980289080_01_P002.tif
+Image 1:	17OCT07103158-P1BS-501653123070_01_P002.tif
+
+Predict...
+Evaluate...
+	Load the building mask...
+	Compute overall residual errors before and after the refinement...
+	Compute building residual errors before and after the refinement...
+	Compute terrain residual errors before and after the refinement...
+
+
+Save prediction...
+Write file: ./demo/results/ResDepth-stereo_generalized\demo_dataset\Stereopair_0_1\DSM_Zurich_initial_prediction.tif
+Write file: ./demo/results/ResDepth-stereo_generalized\demo_dataset\Stereopair_0_1\DSM_Zurich_initial_residuals.tif
+Write file: ./demo/results/ResDepth-stereo_generalized\demo_dataset\Stereopair_0_1\DSM_Zurich_initial_prediction_statistics.txt
+
+
+
+Inference using the following stereo pair:   (1, 2)
+Image 1:	17OCT07103158-P1BS-501653123070_01_P002.tif
+Image 2:	18APR10105411-P1BS-502091706050_01_P002.tif
+
+Predict...
+Evaluate...
+	Load the building mask...
+	Compute overall residual errors before and after the refinement...
+	Compute building residual errors before and after the refinement...
+	Compute terrain residual errors before and after the refinement...
+
+
+Save prediction...
+Write file: ./demo/results/ResDepth-stereo_generalized\demo_dataset\Stereopair_1_2\DSM_Zurich_initial_prediction.tif
+Write file: ./demo/results/ResDepth-stereo_generalized\demo_dataset\Stereopair_1_2\DSM_Zurich_initial_residuals.tif
+Write file: ./demo/results/ResDepth-stereo_generalized\demo_dataset\Stereopair_1_2\DSM_Zurich_initial_prediction_statistics.txt
+
+
+
+Compute residual errors averaged over all predictions...
+
+Done!

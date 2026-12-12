@@ -1,0 +1,5 @@
+./demo/data/satellite_views/15MAR17102414-P1BS-502980289080_01_P002.tif
+./demo/data/satellite_views/17OCT07103158-P1BS-501653123070_01_P002.tif
+./demo/data/satellite_views/18APR10105411-P1BS-502091706050_01_P002.tif
+./demo/data/satellite_views/18JAN29104120-P1BS-502980288020_01_P005.tif
+./demo/data/satellite_views/18MAR24105605-P1BS-501687882040_02_P006.tif

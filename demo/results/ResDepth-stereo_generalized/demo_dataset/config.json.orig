@@ -1,0 +1,25 @@
+{
+  "datasets": [
+    {
+      "name": "demo_dataset",
+      "raster_gt": "./demo/data/dsm/DSM_Zurich_ground_truth.tif",
+      "raster_in": "./demo/data/dsm/DSM_Zurich_initial.tif",
+      "path_image_list": "./demo/data/image_selection/imagelist.txt",
+      "path_pairlist": "./demo/data/image_selection/pairlist_generalized.txt",
+      "mask_building": "./demo/data/mask/Zurich_building_mask.tif",
+      "area_type": "entire"
+    }
+  ],
+  "model": {
+    "weights": "./demo/models/ResDepth-stereo_generalized/checkpoints/Model_best.pth",
+    "architecture": "./demo/models/ResDepth-stereo_generalized/model_config.json",
+    "normalization_geom": "./demo/models/ResDepth-stereo_generalized/DSM_normalization_parameters.p",
+    "normalization_image": "./demo/models/ResDepth-stereo_generalized/Image_normalization_parameters.p"
+  },
+  "general": {
+    "tile_size": 256
+  },
+  "output": {
+    "directory": "./demo/results/ResDepth-stereo_generalized"
+  }
+}

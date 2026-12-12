@@ -1,0 +1,45 @@
+Model name:	UNet
+Model weights:	./demo/models/ResDepth-stereo_generalized/checkpoints/Model_best.pth
+
+
+
+
+Performance Evaluation: Statistics over all predictions
+-------------------------------------------------------
+
+
+STATISTICS, OVERALL: REFINED DSM
+--------------------------------
+
+Maximum residual error [m]:						    15.202 m
+Minimum residual error [m]:						   -16.859 m
+Mean absolute residual error (MAE) [m]:					     2.178 m
+RMSE residual error [m]:						     3.518 m
+Absolute median residual error [m]:					     1.448 m
+Median residual error [m]:						     1.028 m
+Normalized median absolute deviation (NMAD) [m]:			     1.542 m
+
+
+STATISTICS, BUILDING PIXELS: REFINED DSM
+----------------------------------------
+
+Maximum residual error [m]:						    14.525 m
+Minimum residual error [m]:						   -16.859 m
+Mean absolute residual error (MAE) [m]:					     2.638 m
+RMSE residual error [m]:						     4.628 m
+Absolute median residual error [m]:					     1.058 m
+Median residual error [m]:						     0.262 m
+Normalized median absolute deviation (NMAD) [m]:			     1.827 m
+
+
+STATISTICS, TERRAIN PIXELS: REFINED DSM
+---------------------------------------
+
+Maximum residual error [m]:						    15.202 m
+Minimum residual error [m]:						    -3.727 m
+Mean absolute residual error (MAE) [m]:					     1.997 m
+RMSE residual error [m]:						     2.969 m
+Absolute median residual error [m]:					     1.546 m
+Median residual error [m]:						     1.304 m
+Normalized median absolute deviation (NMAD) [m]:			     1.319 m
+

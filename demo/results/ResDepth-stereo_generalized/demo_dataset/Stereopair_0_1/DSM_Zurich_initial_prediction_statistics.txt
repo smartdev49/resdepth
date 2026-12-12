@@ -1,0 +1,85 @@
+Model name:	UNet
+Model weights:	./demo/models/ResDepth-stereo_generalized/checkpoints/Model_best.pth
+
+
+
+
+
+Performance Evaluation
+----------------------
+
+Number of pixels:			65536
+Area [km^2]:				0.00
+
+
+STATISTICS, OVERALL: INITIAL DSM
+---------------------------------
+
+Maximum residual error [m]:						    12.661 m
+Minimum residual error [m]:						   -16.069 m
+Mean absolute residual error (MAE) [m]:					     3.108 m
+RMSE residual error [m]:						     4.380 m
+Absolute median residual error [m]:					     1.927 m
+Median residual error [m]:						     0.404 m
+Normalized median absolute deviation (NMAD) [m]:			     3.458 m
+
+
+STATISTICS, OVERALL: REFINED DSM
+--------------------------------
+
+Maximum residual error [m]:						    14.525 m
+Minimum residual error [m]:						   -15.239 m
+Mean absolute residual error (MAE) [m]:					     2.328 m
+RMSE residual error [m]:						     3.680 m
+Absolute median residual error [m]:					     1.522 m
+Median residual error [m]:						     1.425 m
+Normalized median absolute deviation (NMAD) [m]:			     1.237 m
+
+
+STATISTICS, BUILDING PIXELS: INITIAL DSM
+----------------------------------------
+
+Maximum residual error [m]:						    12.661 m
+Minimum residual error [m]:						   -16.069 m
+Mean absolute residual error (MAE) [m]:					     5.053 m
+RMSE residual error [m]:						     6.153 m
+Absolute median residual error [m]:					     4.724 m
+Median residual error [m]:						    -4.048 m
+Normalized median absolute deviation (NMAD) [m]:			    13.005 m
+
+
+STATISTICS, BUILDING PIXELS: REFINED DSM
+----------------------------------------
+
+Maximum residual error [m]:						    14.525 m
+Minimum residual error [m]:						   -15.239 m
+Mean absolute residual error (MAE) [m]:					     2.617 m
+RMSE residual error [m]:						     4.614 m
+Absolute median residual error [m]:					     1.008 m
+Median residual error [m]:						     0.338 m
+Normalized median absolute deviation (NMAD) [m]:			     1.690 m
+
+
+STATISTICS, TERRAIN PIXELS: INITIAL DSM
+---------------------------------------
+
+Maximum residual error [m]:						    12.609 m
+Minimum residual error [m]:						    -3.887 m
+Mean absolute residual error (MAE) [m]:					     2.342 m
+RMSE residual error [m]:						     3.440 m
+Absolute median residual error [m]:					     1.375 m
+Median residual error [m]:						     1.096 m
+Normalized median absolute deviation (NMAD) [m]:			     2.215 m
+
+
+STATISTICS, TERRAIN PIXELS: REFINED DSM
+---------------------------------------
+
+Maximum residual error [m]:						    14.429 m
+Minimum residual error [m]:						    -2.381 m
+Mean absolute residual error (MAE) [m]:					     2.214 m
+RMSE residual error [m]:						     3.239 m
+Absolute median residual error [m]:					     1.648 m
+Median residual error [m]:						     1.634 m
+Normalized median absolute deviation (NMAD) [m]:			     0.923 m
+

@@ -1,0 +1,51 @@
+Perform data allocation...
+
+Data initialization
+-------------------
+
+Read image pairs...
+
+Dataset 0: demo_dataset
+~~~~~~~~~~~~~~~~~~~~~~~
+
+The following image pair will be used for inference:
+18JAN29104120-P1BS-502980288020_01_P005.tif, 18MAR24105605-P1BS-501687882040_02_P006.tif
+
+
+Read normalization parameters...
+
+
+Define model
+------------
+
+Initialize model...
+Load model weights: ./demo/models/ResDepth-stereo/checkpoints/Model_best.pth
+
+
+Inference
+---------
+
+Dataset 0: demo_dataset
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+Inference using the following stereo pair:   (3, 4)
+Image 3:	18JAN29104120-P1BS-502980288020_01_P005.tif
+Image 4:	18MAR24105605-P1BS-501687882040_02_P006.tif
+
+Predict...
+Evaluate...
+	Load the building mask...
+	Compute overall residual errors before and after the refinement...
+	Compute building residual errors before and after the refinement...
+	Compute terrain residual errors before and after the refinement...
+
+
+Save prediction...
+Write file: ./demo/results/ResDepth-stereo/demo_dataset/Stereopair_3_4/DSM_Zurich_initial_prediction.tif
+Write file: ./demo/results/ResDepth-stereo/demo_dataset/Stereopair_3_4/DSM_Zurich_initial_residuals.tif
+Write file: ./demo/results/ResDepth-stereo/demo_dataset/Stereopair_3_4/DSM_Zurich_initial_prediction_statistics.txt
+
+
+
+Done!

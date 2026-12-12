@@ -1,0 +1,28 @@
+This checkout is the ResDepth source, docs, and demo data.
+
+The full project is split across four public repositories because the tree is about 1.9 GB and GitHub rejects any single file over 100 MB.
+
+1. https://github.com/smartdev49/resdepth
+   This repository. Code, docs, configs, scripts, and demo data/results.
+   Clone it as the project root.
+
+2. https://github.com/smartdev49/resdepth-demo-models
+   Place this repository's files in demo/models/
+
+3. https://github.com/smartdev49/resdepth-pretrained-models
+   Place this repository's files in logs/
+
+4. https://github.com/smartdev49/resdepth-venv
+   Place this repository's files in .venv/
+
+Rebuild the original oversize files (same bytes, checked by SHA-256):
+
+    git clone https://github.com/smartdev49/resdepth
+    git clone https://github.com/smartdev49/resdepth-demo-models demo/models
+    git clone https://github.com/smartdev49/resdepth-pretrained-models logs
+    git clone https://github.com/smartdev49/resdepth-venv .venv
+    python demo/models/restore_large_files.py
+    python logs/restore_large_files.py
+    python .venv/restore_large_files.py
+
+Parts are named <original-filename>.ghpart000, .ghpart001, and so on.

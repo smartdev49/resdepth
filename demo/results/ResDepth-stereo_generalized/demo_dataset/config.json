@@ -1,0 +1,73 @@
+{
+  "datasets": [
+    {
+      "name": "demo_dataset",
+      "raster_gt": "./demo/data/dsm/DSM_Zurich_ground_truth.tif",
+      "raster_in": "./demo/data/dsm/DSM_Zurich_initial.tif",
+      "path_image_list": "./demo/data/image_selection/imagelist.txt",
+      "path_pairlist": "./demo/data/image_selection/pairlist_generalized.txt",
+      "mask_building": "./demo/data/mask/Zurich_building_mask.tif",
+      "area_type": "entire",
+      "allocation_strategy": "entire",
+      "area_defn": {
+        "x_extent": [
+          [
+            0,
+            255
+          ]
+        ],
+        "y_extent": [
+          [
+            0,
+            255
+          ]
+        ]
+      },
+      "image_list": [
+        "./demo/data/satellite_views/15MAR17102414-P1BS-502980289080_01_P002.tif",
+        "./demo/data/satellite_views/17OCT07103158-P1BS-501653123070_01_P002.tif",
+        "./demo/data/satellite_views/18APR10105411-P1BS-502091706050_01_P002.tif",
+        "./demo/data/satellite_views/18JAN29104120-P1BS-502980288020_01_P005.tif",
+        "./demo/data/satellite_views/18MAR24105605-P1BS-501687882040_02_P006.tif"
+      ],
+      "image_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "model": {
+    "weights": "./demo/models/ResDepth-stereo_generalized/checkpoints/Model_best.pth",
+    "architecture": "./demo/models/ResDepth-stereo_generalized/model_config.json",
+    "normalization_geom": "./demo/models/ResDepth-stereo_generalized/DSM_normalization_parameters.p",
+    "normalization_image": "./demo/models/ResDepth-stereo_generalized/Image_normalization_parameters.p",
+    "name": "UNet",
+    "input_channels": "geom-stereo",
+    "settings": {
+      "n_input_channels": 3,
+      "start_kernel": 64,
+      "depth": 5,
+      "act_fn_encoder": "relu",
+      "act_fn_decoder": "relu",
+      "act_fn_bottleneck": "relu",
+      "up_mode": "transpose",
+      "do_BN": true,
+      "outer_skip": true,
+      "outer_skip_BN": false,
+      "bias_conv_layer": true
+    }
+  },
+  "general": {
+    "tile_size": 256,
+    "workers": 16
+  },
+  "output": {
+    "directory": "./demo/results/ResDepth-stereo_generalized"
+  }
+}
